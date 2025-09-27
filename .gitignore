@@ -1,0 +1,21 @@
+# Compiled binaries
+42sh
+*.o
+*.a
+a.out
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug files
+*.dSYM/
+vgcore.*
+*.gcda
+*.gcno
